@@ -1,0 +1,16 @@
+<div class="dashboard-wrapper">
+  <div class="dashboard-card">
+    <h2 class="title">Bienvenido, {{ usuarioActual?.nombre }}</h2>
+
+    <app-ejercicios (ejercicioGuardado)="actualizarEjercicios($event)"></app-ejercicios>
+
+    <div class="exercise-list">
+      <h3>Ejercicios Registrados</h3>
+      <ul>
+        <li *ngFor="let ejercicio of ejercicios" class="exercise-item">
+          {{ ejercicio.tipoEjercicio }} - {{ ejercicio.duracion }} min
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>

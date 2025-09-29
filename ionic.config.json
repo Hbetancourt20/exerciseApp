@@ -1,0 +1,7 @@
+{
+  "name": "appExercise",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

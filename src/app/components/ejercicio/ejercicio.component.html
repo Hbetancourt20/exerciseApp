@@ -1,0 +1,25 @@
+<div class="exercise-wrapper">
+  <div class="exercise-card">
+    <h2 class="title">Registrar Ejercicio</h2>
+    <p class="subtitle">Añade tu actividad física de hoy</p>
+
+    <form (ngSubmit)="guardarEjercicio()" novalidate>
+      <div class="form-field">
+        <label for="tipoEjercicio">Tipo de Ejercicio</label>
+        <input type="text" id="tipoEjercicio" [(ngModel)]="tipoEjercicio" name="tipoEjercicio" required placeholder="Ej. Correr, Pesas" />
+      </div>
+
+      <div class="form-field">
+        <label for="duracion">Duración (minutos)</label>
+        <input type="number" id="duracion" [(ngModel)]="duracion" name="duracion" required placeholder="Ej. 30" />
+      </div>
+
+      <div class="form-field">
+        <label for="comentarios">Comentarios</label>
+        <textarea id="comentarios" [(ngModel)]="comentarios" name="comentarios" placeholder="Opcional: ¿Cómo te sentiste?"></textarea>
+      </div>
+
+      <button type="submit" class="btn-primary">Guardar Ejercicio</button>
+    </form>
+  </div>
+</div>

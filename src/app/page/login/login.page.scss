@@ -1,0 +1,37 @@
+.login-wrapper {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(1200px 600px at 20% -10%, rgba(99,102,241,0.08), transparent 60%),
+    radial-gradient(1000px 500px at 120% 10%, rgba(16,185,129,0.10), transparent 60%),
+    var(--bg);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 28px;
+  animation: floatIn .4s ease-out both;
+}
+
+.extra {
+  margin-top: 16px;
+  font-size: .9rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+.extra a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color .2s;
+}
+
+.extra a:hover { color: var(--indigo); }

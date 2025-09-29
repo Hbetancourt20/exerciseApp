@@ -1,0 +1,60 @@
+.dashboard-wrapper {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(1200px 600px at 20% -10%, rgba(99,102,241,0.08), transparent 60%),
+    radial-gradient(1000px 500px at 120% 10%, rgba(16,185,129,0.10), transparent 60%),
+    var(--bg);
+}
+
+.dashboard-card {
+  width: 100%;
+  max-width: 480px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 28px;
+  animation: floatIn .4s ease-out both;
+}
+
+.title {
+  margin: 0 0 20px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  color: var(--text);
+  letter-spacing: .2px;
+}
+
+h3 {
+  margin: 12px 0;
+  font-size: 1.3rem;
+  color: var(--text);
+  font-weight: 500;
+}
+
+
+.exercise-list {
+  margin-top: 24px;
+}
+
+.exercise-item {
+  font-size: 1rem;
+  color: var(--muted);
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  transition: background-color .2s ease;
+}
+
+.exercise-item:hover {
+  background-color: var(--primary-100);
+  color: var(--primary);
+}
+
+
+@keyframes floatIn {
+  from { transform: translateY(12px); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
